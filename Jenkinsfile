@@ -2,7 +2,7 @@
 
 def gitbranch = env.BRANCH_NAME
 
-ojtmjgillado(
+ojtMJGilladoPipeline(
     gitbranch: gitbranch,
     project_name: "ojt-marieljanegillado-spring-petclinic-app"
 )
